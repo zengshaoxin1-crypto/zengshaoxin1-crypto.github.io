@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>半只蝴蝶结的个人页面</title>
+    <style>
+        :root {
+            --primary-color: #ffb6c1; /* 浅粉色，呼应蝴蝶结主题 */
+            --bg-color: #f9f9f9;
+            --text-color: #333;
+            --card-bg: #fff;
+        }
+        body {
+            font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        h1 { margin: 0; font-size: 2.5rem; }
+        p.subtitle { margin-top: 0.5rem; font-size: 1.1rem; opacity: 0.9; }
+        
+        .container {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .section {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            transition: transform 0.2s;
+        }
+        .section:hover { transform: translateY(-3px); }
+        h2 {
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 0.5rem;
+            color: var(--primary-color);
+        }
+        ul { list-style-type: none; padding: 0; }
+        li {
+            padding: 0.8rem 0;
+            border-bottom: 1px dashed #eee;
+            display: flex;
+            justify-content: space-between;
+        }
+        li:last-child { border-bottom: none; }
+        .tag {
+            background: #eee;
+            padding: 0.2rem 0.6rem;
+            border-radius: 12px;
+            font-size: 0.8rem;
+            color: #666;
+        }
+
+        /* 打赏区域样式 */
+        .donate-section { text-align: center; }
+        .donate-codes {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 1rem;
+        }
+        .donate-box { width: 150px; }
+        .donate-box img {
+            width: 100%;
+            border-radius: 8px;
+            border: 2px solid #eee;
+        }
+        .donate-box p { margin-top: 0.5rem; font-size: 0.9rem; color: #666; }
+        
+        footer {
+            text-align: center;
+            padding: 1rem;
+            color: #999;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🎀 半只蝴蝶结的个人页面</h1>
+    <p class="subtitle">记录前行路上的点点滴滴</p>
+</header>
+
+<div class="container">
+    <div class="section">
+        <h2>📚 考研记录</h2>
+        <ul>
+            <li>
+                <span>完成 830 专业课第一轮复习</span>
+                <span class="tag">进行中</span>
+            </li>
+            <li>
+                <span>梳理 C9/华科 目标院校历年真题</span>
+                <span class="tag">待开始</span>
+            </li>
+            <li>
+                <span>每日英语长难句打卡</span>
+                <span class="tag">已打卡</span>
+            </li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>🎓 毕设进度 (截止日期: 2026-05-10)</h2>
+        <ul>
+            <li>
+                <span>基于 YOLOv8 的 SAR 图像目标识别模型搭建</span>
+                <span class="tag" style="background: #e6f7ff; color: #1890ff;">进行中</span>
+            </li>
+            <li>
+                <span>数据集预处理与增强</span>
+                <span class="tag" style="background: #f6ffed; color: #52c41a;">已完成</span>
+            </li>
+            <li>
+                <span>撰写高质量论文准备投递</span>
+                <span class="tag">待开始</span>
+            </li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>💻 学习与日常</h2>
+        <ul>
+            <li>
+                <span>Python 及 OpenCV 脚本报错排查</span>
+                <span class="tag">技术积累</span>
+            </li>
+            <li>
+                <span>构思个人物品收纳 iOS App 原型</span>
+                <span class="tag">灵感</span>
+            </li>
+            <li>
+                <span>健身减脂：目标 150斤以下 + 增肌</span>
+                <span class="tag" style="background: #fff0f6; color: #eb2f96;">日常计划</span>
+            </li>
+        </ul>
+    </div>
+
+    <div class="section donate-section">
+        <h2>☕ 支持一下半只蝴蝶结</h2>
+        <p>如果你觉得我的分享有帮助，欢迎请我喝杯咖啡！</p>
+        <div class="donate-codes">
+            <div class="donate-box">
+                <img src="https://via.placeholder.com/150?text=WeChat+Pay" alt="微信打赏">
+                <p>微信赞赏</p>
+            </div>
+            <div class="donate-box">
+                <img src="https://via.placeholder.com/150?text=AliPay" alt="支付宝打赏">
+                <p>支付宝打赏</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 半只蝴蝶结. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
